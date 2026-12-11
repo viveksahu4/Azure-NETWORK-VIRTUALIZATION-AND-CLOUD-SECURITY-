@@ -136,12 +136,17 @@ If you want to replicate or practice these labs yourself, you will need:
 
 ---
 
-## 📖 References
+## 📖 References & Important Documentation
+
+> [!IMPORTANT]
+> **Official Microsoft Azure Documentation (Must-Read):**  
+> 👉 [https://learn.microsoft.com/en-us/azure/?product=popular](https://learn.microsoft.com/en-us/azure/?product=popular) — Complete official documentation hub for all popular Azure services, tutorials, architecture guides, and reference docs.
 
 1. **Microsoft Azure Security Engineer Associate Documentation** — *Microsoft Certification, Microsoft* ([Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/))
-2. [Azure Network Security Documentation](https://learn.microsoft.com/en-us/azure/security/fundamentals/network-overview)
-3. [Microsoft Defender for Cloud Documentation](https://learn.microsoft.com/en-us/azure/defender-for-cloud/)
-4. [Microsoft Sentinel Documentation](https://learn.microsoft.com/en-us/azure/sentinel/)
+2. [Microsoft Azure Official Documentation (Popular Services Hub)](https://learn.microsoft.com/en-us/azure/?product=popular)
+3. [Azure Network Security Documentation](https://learn.microsoft.com/en-us/azure/security/fundamentals/network-overview)
+4. [Microsoft Defender for Cloud Documentation](https://learn.microsoft.com/en-us/azure/defender-for-cloud/)
+5. [Microsoft Sentinel Documentation](https://learn.microsoft.com/en-us/azure/sentinel/)
 
 ---
 

@@ -132,6 +132,7 @@ If you want to replicate or practice these labs yourself, you will need:
    - [Azure Portal](https://portal.azure.com/) (Web UI)
    - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) (`az`)
    - [kubectl](https://kubernetes.io/docs/tasks/tools/) (for AKS labs)
+4. **First Step Before Any Lab:** Follow [Practical Basics: Creating an Azure Resource Group](./practical-basics.md) to set up a Resource Group in the Azure Portal.
 
 ---
 

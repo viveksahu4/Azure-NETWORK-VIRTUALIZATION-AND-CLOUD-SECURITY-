@@ -95,7 +95,7 @@ Explores next-generation security paradigms and proactive governance:
 
 | # | Practical Title | Key Objectives & Tasks | Primary Services / Concepts |
 | :-: | :--- | :--- | :--- |
-| **1** | **Set Up a Cloud Environment** | Analyze shared responsibility models and identify cloud security challenges across deployment models. | Cloud Fundamentals, Shared Responsibility |
+| **1** | [**Set Up a Cloud Environment**](./practical-01-cloud-environment.md) | Analyze shared responsibility models and identify cloud security challenges across deployment models. | Cloud Fundamentals, Shared Responsibility |
 | **2** | **Identity and Access Management in Azure** | Create and manage users, groups, and roles in Azure Active Directory (AAD); enable Multi-Factor Authentication (MFA). | Azure AD (Entra ID), RBAC, MFA |
 | **3** | **Configure Secure Networking in Azure** | Set up an Azure Virtual Network (VNet); configure Network Security Groups (NSGs) and User-Defined Routes (UDRs). | Azure VNet, Subnets, NSGs, UDRs |
 | **4** | **Advanced Security with Azure Firewall and WAF** | Set up Azure Firewall for network-level security and configure Web Application Firewall (WAF) for app-layer defense. | Azure Firewall, Application Gateway / WAF |

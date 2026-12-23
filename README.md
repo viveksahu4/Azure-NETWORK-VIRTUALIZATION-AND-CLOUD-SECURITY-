@@ -97,7 +97,7 @@ Explores next-generation security paradigms and proactive governance:
 | :-: | :--- | :--- | :--- |
 | **1** | [**Set Up a Cloud Environment**](./practical-01-cloud-environment.md) | Analyze shared responsibility models and identify cloud security challenges across deployment models. | Cloud Fundamentals, Shared Responsibility |
 | **2** | [**Identity and Access Management in Azure**](./practical-02-iam-entra-mfa.md) | Create and manage users, groups, and roles in Azure Active Directory (AAD); enable Multi-Factor Authentication (MFA). | Azure AD (Entra ID), RBAC, MFA |
-| **3** | **Configure Secure Networking in Azure** | Set up an Azure Virtual Network (VNet); configure Network Security Groups (NSGs) and User-Defined Routes (UDRs). | Azure VNet, Subnets, NSGs, UDRs |
+| **3** | [**Configure Secure Networking in Azure**](./practical-03-vnet-nsg-udr.md) | Set up an Azure Virtual Network (VNet); configure Network Security Groups (NSGs) and User-Defined Routes (UDRs). | Azure VNet, Subnets, NSGs, UDRs |
 | **4** | **Advanced Security with Azure Firewall and WAF** | Set up Azure Firewall for network-level security and configure Web Application Firewall (WAF) for app-layer defense. | Azure Firewall, Application Gateway / WAF |
 | **5** | **Secure Access Management for Azure VMs** | Configure Just-in-Time (JIT) access for Azure Virtual Machines to eliminate standing open management ports. | Microsoft Defender for Cloud, JIT VM Access, Bastion |
 | **6** | **Secure Container Orchestration and Instances** | Deploy and secure Azure Kubernetes Service (AKS) and secure Azure Container Instances (ACI). | AKS, ACI, ACR, Network Isolation |
